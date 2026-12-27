@@ -3,232 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>!!! DZDZ SYMULATOR REMASTERED HD — OFICJALNA STRONA WWW !!!</title>
+  <title>DZDZ Symulator</title>
   <link rel="icon" type="image/svg+xml" href="assets/img/icon.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- TOP CURSED MARQUEE -->
-  <div class="marquee-bar">
-    <marquee behavior="scroll" direction="left" scrollamount="7">
-      +++ WIADOMOŚCI Z DZISIAJ: WARFACE ZBUDOWAŁ NA PRZEDMIEŚCIACH NOWĄ FABRYKĘ ZŁA I DALNA. DZISIAJ UROCZYSTE OTWARCIE +++
-      UWAGA! MLEKO PSUJE SIĘ PO 30 SEKUNDACH! +++
-      SIERŚCIUCH ZAGINĄŁ (MR BOOBS) — NR TEL. 213-769-420 +++
-      BEST VIEWED IN INTERNET EXPLORER 6.0 @ 800x600 +++
-      DARMOWE POBIERANIE BEZ WIRUSÓW (CHYBA) +++
-    </marquee>
-  </div>
+  <div class="page">
+    <img src="assets/img/logo.png" alt="DZDZ Symulator Remastered HD" class="logo">
 
-  <!-- MAIN 2003 TABLE WRAPPER -->
-  <table class="main-table" width="940" align="center" cellpadding="10" cellspacing="6" border="6" bordercolor="#00ff00">
-    <tr>
-      <td colspan="2" class="header-cell" align="center">
-        <div class="blink-banner">
-          🚧 UWAGA!! STRONA W BUDOWIE OD 2004 ROKU!! WŁĄCZ DŹWIĘK!! 🔊 🚧
-        </div>
+    <p class="subtitle">Oficjalna strona gry DZDZ Symulator (Godot 4.7)</p>
 
-        <div class="logo-stage">
-          <img src="assets/img/icon.svg" alt="Godot" class="spin-icon" width="72" height="72">
-          <img src="assets/img/logo.png" alt="DZDZ SYMULATOR REMASTERED HD" class="main-logo" id="mainLogo">
-          <img src="assets/img/ojro.png" alt="OJRO SKLEP" class="ojro-badge" width="130">
-        </div>
-
-        <p class="wordart-sub">
-          ★ NAJLEPSZY SYMULATOR KUPOWANIA MLEKA W POLSCE (GODOT 4.7 JOLT PHYSICS EDITION) ★
-        </p>
-
-        <!-- ACTION BUTTONS USING REAL GAME SPRITES -->
-        <div class="game-buttons">
-          <button type="button" class="img-btn" id="btnPlay" title="URUCHOM DZDZ SYMULATOR">
-            <img src="assets/img/play1.png" alt="GRAJ" id="imgPlay">
-          </button>
-          <button type="button" class="img-btn" id="btnExit" title="WYJDŹ ZE STRONY">
-            <img src="assets/img/exit1.png" alt="WYJDŹ" id="imgExit">
-          </button>
-        </div>
-
-        <div class="sfx-toolbar">
-          <button type="button" class="ugly-btn" id="btnHorn">📯 KLAKSON</button>
-          <button type="button" class="ugly-btn" id="btnFart">💨 TRAP NATION TURBO</button>
-          <button type="button" class="ugly-btn" id="btnNews">📻 WIADOMOŚĆ</button>
-          <button type="button" class="ugly-btn" id="btnCrash">💥 TRZASK</button>
-          <button type="button" class="ugly-btn" id="btnCursor">✨ KURSOR MLEKA: ON</button>
-        </div>
-      </td>
-    </tr>
-
-    <tr>
-      <!-- LEFT SIDEBAR -->
-      <td width="270" valign="top" class="sidebar-cell">
-        <div class="box-title">📌 MENU GŁÓWNE</div>
-        <ul class="ugly-nav">
-          <li><a href="#fabula">► O GRZE / FABUŁA</a></li>
-          <li><a href="#kokpit">► KOKPIT AUTA</a></li>
-          <li><a href="#sterowanie">► STEROWANIE (BHOP!)</a></li>
-          <li><a href="#ojro">► OJRO SKLEP &amp; OGŁOSZENIA</a></li>
-          <li><a href="#ksiega">► KSIĘGA GOŚCI (HOT!)</a></li>
-        </ul>
-
-        <hr class="rainbow-hr">
-
-        <div class="box-title">📝 KARTKA Z LODÓWKI</div>
-        <div class="kartka-wrap">
-          <img src="assets/img/kartka.png" alt="Zapamiętaj! 1. Kup mleko 2. NIE wal konia 3. Idź spać" class="kartka-img">
-          <p class="tiny-caption">Pamiętaj! Najpierw podejdź do klamki!</p>
-        </div>
-
-        <hr class="rainbow-hr">
-
-        <div class="box-title">🥛 TIMER MLEKA</div>
-        <div class="milk-box">
-          <div id="milkTimerText" class="milk-timer">30.0s</div>
-          <button type="button" class="ugly-btn" id="btnMilkReset">KUP MLEKO PONOWNIE</button>
-        </div>
-
-        <hr class="rainbow-hr">
-
-        <div class="counter-box">
-          <div>LICZNIK ODWIEDZIN:</div>
-          <div class="hit-counter" id="hitCounter">00042069</div>
-          <img src="assets/img/loading.png" alt="LOADING" class="loading-mini">
-          <div class="ie-badge">MADE WITH NOTEPAD++ &amp; MS PAINT</div>
-        </div>
-      </td>
-
-      <!-- MAIN CONTENT -->
-      <td valign="top" class="content-cell">
-
-        <!-- SECTION: FABUŁA -->
-        <a name="fabula"></a>
-        <div class="section-box" id="fabula">
-          <h2 class="ugly-h2">🔥 O GRZE: DZDZ SYMULATOR REMASTERED HD 🔥</h2>
-          <p class="comic-text">
-            Budzisz się na kanapie. Na lodówce wisi kartka. Masz jedno proste zadanie:
-            <span class="highlight-yellow">KUPIĆ MLEKO</span> i wrócić przez brązowe drzwi, zanim minie
-            <span class="highlight-red">30 SEKUND</span> i mleko się zepsuje!
-          </p>
-          <p class="comic-text">
-            Na zewnątrz stoi Twój potężny samochód przed wejściem. Tymczasem
-            <b style="color:#00ffff;">WARFACE</b> zbudował na przedmieściach nową
-            <b style="color:#ff00ff;">FABRYKĘ ZŁA I DALNA</b>! Czy dasz radę zrobić bunnyhopa na spacji,
-            ominąć pieszych i nie rozwalić auta na zakręcie?
-          </p>
-          <div class="factory-preview">
-            <img src="assets/img/works_front.png" alt="Fabryka Zła i Dalna" class="ugly-photo">
-            <div class="tiny-caption">▲ ZDJĘCIE SATELITARNE: FABRYKA ZŁA I DALNA (PRZEDMIEŚCIA) ▲</div>
-          </div>
-        </div>
-
-        <!-- SECTION: KOKPIT -->
-        <a name="kokpit"></a>
-        <div class="section-box" id="kokpit">
-          <h2 class="ugly-h2">🚗 SYMULATOR KOKPITU AUTA (LIVE DEMO!!)</h2>
-          <table width="100%" cellpadding="6" cellspacing="4" border="3" bordercolor="#ffff00" bgcolor="#1a0033">
-            <tr>
-              <td width="50%" align="center">
-                <img src="assets/img/car_health.png" alt="STAN SAMOCHODU" class="dash-img">
-                <div class="hp-bar-outer">
-                  <div class="hp-bar-inner" id="hpBar" style="width: 100%;">100%</div>
-                </div>
-                <div id="carStatusMsg" class="status-msg">STAN: IGŁA (BEZWYPADKOWY)</div>
-              </td>
-              <td width="50%" align="center">
-                <div class="speedo-wrap">
-                  <img src="assets/img/speedometer.png" alt="PRĘDKOŚĆ" class="dash-img">
-                  <div class="speedo-readout" id="speedReadout">0 km/h</div>
-                </div>
-                <button type="button" class="ugly-btn" id="btnIgnition">🔑 ODPAL SILNIK &amp; GAZUJ!</button>
-                <button type="button" class="ugly-btn" id="btnRepair">🔧 KLEPANIE BLACHY</button>
-              </td>
-            </tr>
-          </table>
-        </div>
-
-        <!-- SECTION: STEROWANIE -->
-        <a name="sterowanie"></a>
-        <div class="section-box" id="sterowanie">
-          <h2 class="ugly-h2">⌨️ STEROWANIE (OFICJALNA INSTRUKCJA)</h2>
-          <table width="100%" cellpadding="5" cellspacing="2" border="3" bordercolor="#00ffff" class="controls-table">
-            <tr bgcolor="#ff00ff" style="color:#ffff00;">
-              <th>KLAWISZ</th>
-              <th>DZIAŁANIE</th>
-            </tr>
-            <tr><td><b>Enter</b></td><td>Pomiń aktualne intro</td></tr>
-            <tr><td><b>WASD + Mysz</b></td><td>Ruch i obrót kamery</td></tr>
-            <tr><td><b>Shift</b></td><td>Sprint</td></tr>
-            <tr><td><b>Ctrl / C</b></td><td>Kucanie</td></tr>
-            <tr><td><b>Spacja</b></td><td>Skok. Przy lądowaniu naciśnij ponownie + strafe myszą (BHOP!)</td></tr>
-            <tr><td><b>E</b></td><td>Interakcja, wstawanie z kanapy, wsiadanie i wysiadanie</td></tr>
-            <tr><td><b>W / S w aucie</b></td><td>Gaz, hamowanie i wsteczny</td></tr>
-            <tr><td><b>A / D w aucie</b></td><td>Kierownica</td></tr>
-            <tr><td><b>Spacja / Shift w aucie</b></td><td>Hamulec ręczny</td></tr>
-            <tr><td><b>Esc</b></td><td>Pauza / powrót do menu (zeruje misję!)</td></tr>
-          </table>
-        </div>
-
-        <!-- SECTION: OJRO SKLEP -->
-        <a name="ojro"></a>
-        <div class="section-box" id="ojro">
-          <h2 class="ugly-h2">🛒 OJRO SKLEP — TABLICA OGŁOSZEŃ &amp; PROMOCJE</h2>
-          <div class="ojro-header">
-            <img src="assets/img/otwarte.png" alt="OTWARTE" height="70">
-            <img src="assets/img/ojro.png" alt="OJRO SKLEP" height="70">
-          </div>
-          <table width="100%" cellpadding="6" cellspacing="4" border="4" bordercolor="#ff6600">
-            <tr>
-              <td width="50%" valign="top" align="center" bgcolor="#002200">
-                <img src="assets/img/ogloszenia.png" alt="Sierściuch Zaginął - Mr Boobs" class="ugly-photo">
-                <div class="tiny-caption">PILNE OGŁOSZENIE Z TABLICY</div>
-              </td>
-              <td width="50%" valign="top" align="center" bgcolor="#220022">
-                <img src="assets/img/oferta.png" alt="Oferta Ojro Sklep" class="ugly-photo">
-                <br><br>
-                <img src="assets/img/pieczywo.png" alt="Pieczywo" class="ugly-photo">
-              </td>
-            </tr>
-          </table>
-        </div>
-
-        <!-- SECTION: KSIĘGA GOŚCI -->
-        <a name="ksiega"></a>
-        <div class="section-box" id="ksiega">
-          <h2 class="ugly-h2">📖 KSIĘGA GOŚCI (WPISZ SIĘ!!)</h2>
-          <form id="guestbookForm" class="guest-form">
-            <label>Twój Nick: <input type="text" id="guestNick" maxlength="24" placeholder="np. xX_MlekoKiller_PL_Xx" required></label>
-            <br><br>
-            <label>Wiadomość: <input type="text" id="guestMsg" maxlength="140" placeholder="ale zajebista strona 10/10" required style="width: 65%;"></label>
-            <button type="submit" class="ugly-btn">WYŚLIJ WPIS ✍️</button>
-          </form>
-          <div id="guestbookEntries" class="guest-entries"></div>
-        </div>
-
-      </td>
-    </tr>
-
-    <tr>
-      <td colspan="2" align="center" class="footer-cell">
-        <marquee direction="right" scrollamount="5">
-          © 2004-2026 DZDZ SYMULATOR TEAM ★ ALL RIGHTS RESERVED ★ NIE WAL KONIA ★ KUP MLEKO ★
-        </marquee>
-        <p class="tiny-caption">
-          Strona zoptymalizowana pod rozdzielczość 800x600 i modem 56k.
-        </p>
-      </td>
-    </tr>
-  </table>
-
-  <!-- FAKE LOADING / PLAY MODAL -->
-  <div id="playModal" class="modal-overlay" style="display:none;">
-    <div class="modal-box">
-      <img src="assets/img/loading.png" alt="LOADING" style="max-width: 100%;">
-      <h3 style="color:#00ff00; font-family:'Comic Sans MS', cursive;">ŁADOWANIE DZDZ SYMULATOR.EXE...</h3>
-      <div class="fake-progress-outer">
-        <div class="fake-progress-inner" id="fakeProgress">0%</div>
-      </div>
-      <p id="loadingFlavor" style="color:#ffff00;">Inicjalizacja Jolt Physics i lodówki...</p>
-      <button type="button" class="ugly-btn" id="btnCloseModal">ZAMKNIJ TO OKNO (ESC)</button>
+    <div class="buttons">
+      <button type="button" class="img-btn" id="btnPlay">
+        <img src="assets/img/play1.png" alt="GRAJ" id="imgPlay">
+      </button>
+      <button type="button" class="img-btn" id="btnExit">
+        <img src="assets/img/exit1.png" alt="WYJDŹ" id="imgExit">
+      </button>
     </div>
+
+    <hr>
+
+    <h2>O grze</h2>
+    <p>
+      Budzisz się w pokoju. Kartka wisi na lodówce. Po zapamiętaniu zadania podejdź do klamki.
+      Na zewnątrz stoi samochód. Musisz kupić mleko w Ojro Sklepie i wrócić zanim się zepsuje (30 sekund).
+      Tymczasem Warface zbudował na przedmieściach nową fabrykę zła i dalna.
+    </p>
+
+    <div class="row">
+      <img src="assets/img/kartka.png" alt="Kartka z lodówki" class="small-img">
+      <img src="assets/img/works_front.png" alt="Fabryka" class="wide-img">
+    </div>
+
+    <hr>
+
+    <h2>Sterowanie</h2>
+    <table border="1" cellpadding="6" cellspacing="0">
+      <tr><th>Klawisz</th><th>Działanie</th></tr>
+      <tr><td>Enter</td><td>Pomiń aktualne intro</td></tr>
+      <tr><td>WASD + Mysz</td><td>Ruch i kamera</td></tr>
+      <tr><td>Shift</td><td>Sprint</td></tr>
+      <tr><td>Ctrl / C</td><td>Kucanie</td></tr>
+      <tr><td>Spacja</td><td>Skok (bhop przy lądowaniu)</td></tr>
+      <tr><td>E</td><td>Interakcja / wsiadanie do auta</td></tr>
+      <tr><td>W / S / A / D w aucie</td><td>Jazda i skręcanie</td></tr>
+      <tr><td>Spacja / Shift w aucie</td><td>Hamulec</td></tr>
+      <tr><td>Esc</td><td>Pauza</td></tr>
+    </table>
+
+    <hr>
+
+    <h2>Ojro Sklep</h2>
+    <div class="row">
+      <img src="assets/img/ojro.png" alt="Ojro Sklep" class="small-img">
+      <img src="assets/img/ogloszenia.png" alt="Ogłoszenia" class="small-img">
+    </div>
+
+    <hr>
+    <p class="footer">DZDZ Symulator</p>
   </div>
 
   <script src="script.js"></script>
